@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>English Janala</title>
-
+    <link rel="stylesheet" href="./style/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
 </head>
 <body>
     <header>
@@ -53,17 +54,35 @@
     <main>
         <section class="learn">
             <div class="text-center flex flex-wrap justify-center gap-3 w-10/12" id="level-container">
-    
+               
             </div>
             <div class="bg-gray-200 p-20 mt-5 text-center flex flex-wrap gap-3" id="word-container">
-                <p class="text-gray-500">আপনি এখনো কোন Lesson Select করেন নি</p>
-                <h1 class="text-gray-700 text-3xl font-bold mt-3">একটি Lesson Select করুন।</h1>
-            <!-- card -->
+                <div class="primary-msg bg-gray-200 p-20 mt-5 text-center">
+                    <p class="text-gray-500">আপনি এখনো কোন Lesson Select করেন নি</p>
+                    <h1 class="text-gray-700 text-3xl font-bold mt-3">একটি Lesson Select করুন।</h1>
+                </div>
                 
+            <!-- card -->
             
             </div>
             
         </section>
+
+             <!-- Open the modal using ID.showModal() method -->
+            <!-- <button class="btn" onclick="my_modal_5.showModal()">open modal</button> -->
+            <dialog id="word_modal" class="modal modal-bottom sm:modal-middle">
+            <div class="modal-box">
+                <div id="details-container">
+                    
+                </div>
+                <div class="modal-action">
+                <form method="dialog">
+                    <!-- if there is a button in form, it will close the modal -->
+                    <button class="btn">Close</button>
+                </form>
+                </div>
+            </div>
+            </dialog>
     </main>
 
     <script src="./scripts/script.js"></script>
